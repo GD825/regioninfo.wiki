@@ -1,3 +1,50 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {margin:0;}
+
+.navbar {
+  overflow: hidden;
+  background-color: #333;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.navbar a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.navbar a:hover {
+  background: #ddd;
+  color: black;
+}
+
+.main {
+  padding: 16px;
+  margin-top: 30px;
+  height: 1500px; /* Used in this example to enable scrolling */
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="#Imp">Impostors</a>
+  <a href="#Crew">Crewmates</a>
+  <a href="#NeutK">Neutral Killers</a>
+  <a href="#NeutP">Neutral Passive</a>
+  <a href="#Guess">Guessers</a>
+  <a href="#Mod">Modifiers</a>
+  <a href="#Stat">Status Icons</a>
+</div>
+
+<div class="main">
 ## Roles
 
 | Impostor                               | Crewmate                        | Neutral Killing                   | Neutral Passive                        | Modifier                  |
@@ -3091,3 +3138,5 @@ Gives even more tasks to a player.
 | Additional Long Tasks        | How many additional Long Tasks the Workhorse receives                     |    Number    |     1     |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+</div>
