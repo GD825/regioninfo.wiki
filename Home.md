@@ -2027,7 +2027,7 @@ __Win Condition__: Douse & Ignite All Living Players<br>
 Role Description
 Use the Kill button repeatedly next to a player to douse oil onto them. The player is doused when they are marked by a full orange circle. To win, douse all players and ignite them by using the Pet button.<br>
 
-### Game Options
+Game Options
 |            Name              |                                        Description                                      |     Type     |  Default  | 
 | ---------------------------- | --------------------------------------------------------------------------------------- | :----------: | :-------: |
 | Asronist                     | The probability of the Arsonist appearing                                               |  Percentage  |    0%     |
@@ -2465,6 +2465,8 @@ If `Steals Exact Role` is OFF then the Amnesiac becomes:
  Neutral Passive = Opportunist<br>
  Crewmate = Sheriff<br>
  Else (e.g. Impostor Madmate, etc.) = Jester<br>
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Amalgamation
 
