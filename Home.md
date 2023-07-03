@@ -65,7 +65,7 @@ __Team__: Impostor<br>
 __Base__: Impostor<br>
 __Ability__: Guess Roles To Kill<br>
 
-#### Role Description 
+Role Description 
 Assassin is an evil guesser and part of the Impostor team. While in meeting the Assassin first vote locks in the player they're going to guess. Then the Assassin uses a chat command to guess the role (i.e. /r [role]). The Assassin's second guess locks in the guess. The Assassin has the ability to kill regularly and will suicide if they miss-guess.<br>
 
 Game Options (incomplete)
@@ -88,7 +88,7 @@ __Indicator/Symbols__: "BLACKMAILED" Text Over Targeted Player<br>
 `Originally Developed by Tealeaf/단풍잎`<br>
 `Idea by Town of Us Reactivated & Town of Us`<br>
 
-#### Role Description
+Role Description
 
 Shapeshift into a player to blackmail them. During meeting, the blackmailed player will have text displaying "BLACKMAILED" to all players. If the player writes a certain number of messages (determined by host) while blackmailed, they will be executed.
 
@@ -114,7 +114,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Target<br>
 `Originally Developed by: Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description 
+Role Description 
 Collect Bounty from Target players (marked by black name). If the Bounty Hunter kills their target, their kill cooldown is significantly reduced for their next kill. The time it takes for the target to change, the kill cooldown after killing their target, and kill cooldown after killing a non-target are predetermined by host in settings.<br>
 
 Game Options
@@ -140,7 +140,7 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: こう。`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description 
+Role Description 
 Shapeshift into a player and cause every living player to shapeshift into the chosen player for a short amount of time. When the duration is over, or if a meeting is called, players return to their normal form.<br>
 
 Game Options
@@ -166,7 +166,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Mode<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Det`<br>
 
-#### Role Description
+Role Description
 Use the Pet button to alternate between Role-Blocking and Killing. Role-Blocks prevent killing, reporting dead bodies, calling meetings, shapeshifting, and venting.<br>
 
 Game Options
@@ -191,7 +191,7 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Discussions`<br>
 
-#### Role Description
+Role Description
 The Creeper's only job is to cause as much devasation as possible. Use either your Pet or Shapeshift button to kill yourself and any player within a radius. You might find yourself lucky and be protected from your bombs with a shield (ex. medic shield) and live to see another day. If the option is off however, not even the medic shield will protect you.<br>
 
 Game Options
@@ -218,10 +218,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description 
+Role Description 
 Use Pet button to teleport everyone to a random vent.<br>
 
-### Game Options
+Game Options
 |           Name           |                         Description                       |     Type     |  Default  | 
 | ------------------------ | --------------------------------------------------------- | :----------: | :-------: |
 | Disperser                | The probability of the Disperser appearing                |  Percentage  |    0%     |
@@ -243,10 +243,10 @@ __Indicatior/Symbols__: Text Cooldown Displaying Time Until Able To Escape & Unt
 `Originally Developed by: Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description 
+Role Description 
 First use Pet button to mark a location. Then, after a set cooldown, you can re-use the Pet button to teleport back to your marked location. This will then put the mark ability back on cooldown.<br>
 
-### Game Options
+Game Options
 |           Name           |                      Description                      |     Type     |  Default  | 
 | ------------------------ | ----------------------------------------------------- | :----------: | :-------: |
 | Escapist                 | The probability of the Escapist appearing             |  Percentage  |    0%     |
@@ -269,13 +269,13 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: こう。`<br>
 `Idea by こう。`<br>
 
-#### Role Description
+Role Description
 Use Pet button to plant a fireworks (i.e. bombs) around the map until Max Firework Count has been reached. Make sure you have enough room for the pet animation. Shapeshift to detonate all of the Fireworks, killing everyone within radius of each one. <br><br>
 
 Note: The explosion goes through walls.<br>
 The FireWorks can also kill normally between placing fireworks.<br>
 
-### Game Options
+Game Options
 |              Name               |                                                Description                                                |      Type      |  Default   | 
 | ------------------------------- | --------------------------------------------------------------------------------------------------------- | :------------: | :--------: |
 | FireWorks                       | The probability of the FireWorks appearing                                                                |   Percentage   |     0%     |
@@ -302,10 +302,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Discussions`<br>
 
-#### Role Description
+Role Description
 The Freezer can freeze a player in place by shapeshifting into them. The player will be frozen until the Freezer unshapeshifts. Freezer may kill normally shifted or unshifted.<br>
 
-### Game Options
+Game Options
 |      Name       |                    Description                  |     Type     |  Default  | 
 | --------------- | ----------------------------------------------- | :----------: | :-------: |
 | Freezer         | The probability of the Freezer appearing        |  Percentage  |    0%     |
@@ -328,10 +328,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Using the Pet button sets off a bomb, blinding players in a fixed-distance. It may also blind allied-Impostors, based on host's settings. During this time The Grenadier may kill undetected.<br>
 
-### Game Options
+Game Options
 |        Name         |                     Description                        |     Type     |  Default  | 
 | ------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Grenadier           | The probability of the Grenadier appearing             |  Percentage  |    0%     |
@@ -357,10 +357,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by paigecourtney "CC"`<br>
 
-#### Role Description
+Role Description
 The Identity Thief shifts into whoever they kill. The disguise lasts until they are ready to kill again, or, optionally, until they kill another player and shift into their next victim.<br>
 
-### Game Options  
+Game Options  
 |          Name           |                            Description                          |     Type     |  Default  | 
 | ----------------------- | --------------------------------------------------------------- | :----------: | :-------: |
 | Identity Thief          | The probability of the Identity Thief appearing                 |  Percentage  |    0%     |
@@ -380,10 +380,10 @@ __Indicatior/Symbols__: None<br>
 
 `Idea by Town of Us Reactivated`
 
-#### Role Description
+Role Description
 Choose between killing and cleaning at the end of kill cooldown. Once the choice is made, the Janitor's Kill Button is reset. Use Report button to clean dead bodies, making them unreportable. Use Kill button to kill players<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |            Name            |                    Description                      |     Type     |  Default  | 
 | -------------------------- | --------------------------------------------------- | :----------: | :-------: |
 | Janitor                    | The probability of the Janitor appearing            |  Percentage  |    0%     |
@@ -404,7 +404,7 @@ __Indicatior/Symbols__: Counter Showing Number of Bullets (striked-through until
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 The Mafioso is a unique impostor role, who cannot kill off the bat. Instead the Mafioso must complete tasks in order to gain cash. During meetings, the Mafioso can use their cash to purchase a couple of different items.<br>
 Type /o to see how much each item costs.<br> 
 Only items you are able to use/buy will show up in the shop.<br>
@@ -414,7 +414,7 @@ __Bullet__: Required to use with the Tommy Gun<br>
 __Bulletproof Vest__: Gives the Mafioso one-time use invincibility for next round<br>
 __Role Revealer__: Allows the Mafioso to reveal the role of one other player<br>
 
-### Game Options
+Game Options
 |               Name              |               Description                |     Type     |  Default  |
 | ------------------------------- | ---------------------------------------- | :----------: | :-------: |
 | Mafioso                         | The probability of the Mafioso appearing |  Percentage  |    0%     |
@@ -445,10 +445,10 @@ __Indicatior/Symbols__: If Enabled, Your Name Will be Purple During Your Ability
 `Originally Developed by: Kihi, しゅー, そうくん, ゆりの`<br>
 `Idea by Kihi`<br>
 
-#### Role Description
+Role Description
 Mare gains special powers during specific sabotages (determined by host). These powers may include: Increased Speed and Decreased Kill-Cooldown. Be careful! If enabled in settings, your name will appear Purple while your ability is active.<br>
 
-### Game Options
+Game Options
 |               Name             |                                 Description                                    |    Type    |    Default    |
 | ------------------------------ | ------------------------------------------------------------------------------ | :--------: | :-----------: |
 | Mare                           | The probability of the Mare appearing                                          | Percentage |      0%       | 
@@ -478,10 +478,10 @@ __Indicatior/Symbols__: "Manipulated!" text on manipulated players<br>
 
 `Idea by Gurge 44`<br>
 
-#### Role Description
+Role Description
 Mastermind marks a player with their Kill button. After a delay, that player will gain text saying they've been Manipulated, and a countdown will begin. That player must kill another player before their countdown ends (by using either Pet or Kill), otherwise they suicide.
 
-### Game Options
+Game Options
 |              Name             |                   Description                    |     Type     |  Default  |
 | ----------------------------- | ------------------------------------------------ | :----------: | :-------: |
 | Mastermind                    | The probability of the Mastermind appearing      |  Percentage  |    0%     |
@@ -507,10 +507,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description 
+Role Description 
 Use the Pet button to teleport to the last vent used. Make sure you have enough room for the pet animation. Kill, vent, and sabotage like any other impostor role.<br>
 
-### Game Options
+Game Options
 |           Name         |                   Description                     |     Type     |  Default  | 
 | ---------------------- | ------------------------------------------------- | :----------: | :-------: |
 | Miner                  | The probability of the Miner appearing            |  Percentage  |    0%     |
