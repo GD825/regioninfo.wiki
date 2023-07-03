@@ -7,9 +7,10 @@ __Base__: Impostor<br>
 __Ability__: Guess Roles To Kill<br>
 
 Role Description 
+
 Assassin is an evil guesser and part of the Impostor team. While in meeting the Assassin first vote locks in the player they're going to guess. Then the Assassin uses a chat command to guess the role (i.e. /r [role]). The Assassin's second guess locks in the guess. The Assassin has the ability to kill regularly and will suicide if they miss-guess.
 
-To Make a Normal Vote, and not a Guess, Hit Skip Vote First, then the Player you want to vote.
+To Make a Normal Vote, and not a Guess, Hit Skip Vote First, then the Player you want to vote.<br>
 To Skip your Vote completely: Hit Skip Vote Button Twice.
 <br>
 
@@ -60,6 +61,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Target<br>
 `Idea by The Other Roles`<br>
 
 Role Description 
+
 Collect Bounty from Target players (marked by black name). If the Bounty Hunter kills their target, their kill cooldown is significantly reduced for their next kill. The time it takes for the target to change, the kill cooldown after killing their target, and kill cooldown after killing a non-target are predetermined by host in settings.<br>
 
 Game Options
@@ -86,6 +88,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`<br>
 
 Role Description 
+
 Shapeshift into a player and cause every living player to shapeshift into the chosen player for a short amount of time. When the duration is over, or if a meeting is called, players return to their normal form.<br>
 
 Game Options
@@ -112,6 +115,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Mode<br>
 `Idea by Det`<br>
 
 Role Description
+
 Use the Pet button to alternate between Role-Blocking and Killing. Role-Blocks prevent killing, reporting dead bodies, calling meetings, shapeshifting, and venting.<br>
 
 Game Options
@@ -137,6 +141,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Discussions`<br>
 
 Role Description
+
 The Creeper's only job is to cause as much devasation as possible. Use either your Pet or Shapeshift button to kill yourself and any player within a radius. You might find yourself lucky and be protected from your bombs with a shield (ex. medic shield) and live to see another day. If the option is off however, not even the medic shield will protect you.<br>
 
 Game Options
@@ -164,6 +169,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`<br>
 
 Role Description 
+
 Use Pet button to teleport everyone to a random vent.<br>
 
 Game Options
@@ -189,6 +195,7 @@ __Indicatior/Symbols__: Text Cooldown Displaying Time Until Able To Escape & Unt
 `Idea by Town of Us Reactivated`<br>
 
 Role Description 
+
 First use Pet button to mark a location. Then, after a set cooldown, you can re-use the Pet button to teleport back to your marked location. This will then put the mark ability back on cooldown.<br>
 
 Game Options
@@ -215,6 +222,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by こう。`<br>
 
 Role Description
+
 Use Pet button to plant a fireworks (i.e. bombs) around the map until Max Firework Count has been reached. Make sure you have enough room for the pet animation. Shapeshift to detonate all of the Fireworks, killing everyone within radius of each one. <br><br>
 
 Note: The explosion goes through walls.<br>
@@ -248,6 +256,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Discussions`<br>
 
 Role Description
+
 The Freezer can freeze a player in place by shapeshifting into them. The player will be frozen until the Freezer unshapeshifts. Freezer may kill normally shifted or unshifted.<br>
 
 Game Options
@@ -274,6 +283,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`<br>
 
 Role Description
+
 Using the Pet button sets off a bomb, blinding players in a fixed-distance. It may also blind allied-Impostors, based on host's settings. During this time The Grenadier may kill undetected.<br>
 
 Game Options
@@ -303,6 +313,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by paigecourtney "CC"`<br>
 
 Role Description
+
 The Identity Thief shifts into whoever they kill. The disguise lasts until they are ready to kill again, or, optionally, until they kill another player and shift into their next victim.<br>
 
 Game Options  
@@ -326,6 +337,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`
 
 Role Description
+
 Choose between killing and cleaning at the end of kill cooldown. Once the choice is made, the Janitor's Kill Button is reset. Use Report button to clean dead bodies, making them unreportable. Use Kill button to kill players<br>
 
 Game Options (incomplete)
@@ -350,6 +362,7 @@ __Indicatior/Symbols__: Counter Showing Number of Bullets (striked-through until
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
 Role Description
+
 The Mafioso is a unique impostor role, who cannot kill off the bat. Instead the Mafioso must complete tasks in order to gain cash. During meetings, the Mafioso can use their cash to purchase a couple of different items.<br>
 Type /o to see how much each item costs.<br> 
 Only items you are able to use/buy will show up in the shop.<br>
@@ -391,6 +404,7 @@ __Indicatior/Symbols__: If Enabled, Your Name Will be Purple During Your Ability
 `Idea by Kihi`<br>
 
 Role Description
+
 Mare gains special powers during specific sabotages (determined by host). These powers may include: Increased Speed and Decreased Kill-Cooldown. Be careful! If enabled in settings, your name will appear Purple while your ability is active.<br>
 
 Game Options
@@ -424,6 +438,7 @@ __Indicatior/Symbols__: "Manipulated!" text on manipulated players<br>
 `Idea by Gurge 44`<br>
 
 Role Description
+
 Mastermind marks a player with their Kill button. After a delay, that player will gain text saying they've been Manipulated, and a countdown will begin. That player must kill another player before their countdown ends (by using either Pet or Kill), otherwise they suicide.
 
 Game Options
@@ -453,6 +468,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`<br>
 
 Role Description 
+
 Use the Pet button to teleport to the last vent used. Make sure you have enough room for the pet animation. Kill, vent, and sabotage like any other impostor role.<br>
 
 Game Options
@@ -476,6 +492,7 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Innersloth`<br>
 
 Role Description 
+
 The Morphling can shapeshift themselves into any player that was still alive at the end of the last meeting. It is a renamed Shapeshifter role in vanilla Among Us.<br>
 
 Game Options
@@ -533,6 +550,7 @@ __Indicatior/Symbols__: Counter Displaying Current Vote Increase<br>
 `Idea by Discussions`<br>
 
 Role Description
+
 The Pickpocket is an Impostor who steals the votes of players they kill. These votes stack up, which can make the Pickpocket very powerful.<br>
 
 Game Options
@@ -561,6 +579,7 @@ __Indicatior/Symbols__: "◆" Indicator On Puppeted Players<br>
 `Idea by The Other Roles`<br>
 
 Role Description
+
 The Puppeteer can control a player and force them to kill the next non-impostor they come near. Use the Kill button next to a player to gain control over them. If the killed player has an ability that activates upon death, the effect will land on the controlled player instead of the Puppeteer. It is not possible for puppeteer to perform a normal kill.<br>
 
 Game Options 
@@ -584,6 +603,7 @@ __Indicatior/Symbols__: Timer Showing When Serial Killer Is Going To Suicide<br>
 `Idea by Town of Host`<br>
 
 Role Description
+
 Has a reduced Kill-Cooldown (determined by host). Kill players before cooldown expires to avoid suicide.
 
 Game Options
@@ -647,6 +667,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by Town of Us Reactivated`<br>
 
 Role Description 
+
 A normal impostor that can go invisible when entering a vent. While invisible, the Swooper can do all normal things (kill, sabotage, vent). Be careful! Depending on the host's options you may be revealed when killing another player.<br>
 
 Game Options 
@@ -675,6 +696,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by みぃー`<br>
 
 Role Description
+
 Killing a player decreases meeting/voting time. Option: When TimeThief is expelled or killed, time is restored back to normal.<br>
 
 Game Options
@@ -701,9 +723,10 @@ __Indicatior/Symbols__: None<br>
 `Idea by The Other Roles`<br>
 
 Role Description
+
 The Vampire bites it's targets, resulting in a delayed kill. The bitten player will die after several seconds or when the next meeting is called. If the vampire bites [Bait](#Bait), the player will die immediately and a self-report will be forced.<br>
 
- Vampiress 
+**Vampiress** 
 
 <img align="right" width="" height="200" src="https://media.discordapp.net/attachments/1034687568643641354/1118604102541267154/image.png?width=1193&height=671">
 
@@ -716,6 +739,7 @@ __Indicatior/Symbols__: Text Indicator Showing Current Mode<br>
 `Idea by shiftyrose`<br>
 
  Vampiress Role Description 
+
 The Vampiress works exactly like the [Vampire](#vampire) with one exception, it can also make direct kills. Use the Pet Button to switch between Bites and Kills.<br>
 
 Game Options
@@ -745,6 +769,7 @@ __Indicatior/Symbols__: None<br>
 `Idea by The Other Roles`<br>
 
 Role Description
+
 Use the Kill Button to curse a Player. The next time the Warlock shapeshifts, the cursed player will kill the nearest person. The Warlock may kill normally while shapeshifted. Be Careful! Cursed players can kill Impostors (and even the Warlock themself!).<br>
 
 Game Options
@@ -770,6 +795,7 @@ __Indicatior/Symbols__: Cross On Cursed Players <br>
 `Idea by The Other Roles`<br>
 
 Role Description
+
 Alternate between curses and killing by utilizing the Kill Button. Players who are cursed by the Witch will be seen with a cross during the meeting. If the Witch is not voted off during this meeting, the cursed player dies. Regular kill self-reports [Bait](#Bait). Curse does not self-report [Bait](#Bait).<br>
 
 Game Options
@@ -795,6 +821,7 @@ __Indicatior/Symbols__: None <br>
 `Idea by Discussions`<br>
 
 Role Description
+
 The Yin Yanger is an Impostor with the ability to make two crewmates kill each other. Use the Kill button to tag two players. When they come within kill distance, they will kill each other. Yin Yanger can kill normally once targets have been set.<br>
 
 Game Options
