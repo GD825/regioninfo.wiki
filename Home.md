@@ -2468,7 +2468,7 @@ If `Steals Exact Role` is OFF then the Amnesiac becomes:
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Amalgamation
+## Amalgamation
 
 <img align="right" width="" height="200" src="https://media.discordapp.net/attachments/1108944832493277264/1118956193654775899/Amalgamation.png?width=1193&height=671">
 
@@ -2479,7 +2479,8 @@ __Win Condition__: Determined In Settings<br>
 
 `Idea by Town of Us Reactivated`<br>
 
-Amalgamation Role Description 
+Role Description 
+
 The Amalgamation gains (becomes) the abilities of every player they report.<br>
 
 Game Options
