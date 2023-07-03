@@ -66,7 +66,11 @@ __Base__: Impostor<br>
 __Ability__: Guess Roles To Kill<br>
 
 Role Description 
-Assassin is an evil guesser and part of the Impostor team. While in meeting the Assassin first vote locks in the player they're going to guess. Then the Assassin uses a chat command to guess the role (i.e. /r [role]). The Assassin's second guess locks in the guess. The Assassin has the ability to kill regularly and will suicide if they miss-guess.<br>
+Assassin is an evil guesser and part of the Impostor team. While in meeting the Assassin first vote locks in the player they're going to guess. Then the Assassin uses a chat command to guess the role (i.e. /r [role]). The Assassin's second guess locks in the guess. The Assassin has the ability to kill regularly and will suicide if they miss-guess.
+
+To Make a Normal Vote, and not a Guess, Hit Skip Vote First, then the Player you want to vote.
+To Skip your Vote completely: Hit Skip Vote Button Twice.
+<br>
 
 Game Options (incomplete)
 |                  Name                  |                           Description                       |     Type     |  Default  | 
@@ -878,10 +882,10 @@ __Win Condition__: Win With Impostors<br>
 `Originally Developed by: Discussions`<br>
 `Idea by crewpostor`<br>
 
-#### Role Description
+Role Description
 Complete a task to instantly kill the player nearest you (even impostors and other killing roles).<br>
 
-### Game Options
+Game Options
 |              Name               |                         Description                         |     Type     |  Default  | 
 | ------------------------------- | ----------------------------------------------------------- | :----------: | :-------: |
 | CrewPostor                      | The probability of the CrewPostor appearing                 |  Percentage  |    0%     |
@@ -909,14 +913,14 @@ __Win Condition__: Win With Impostors<br>
 `Originally Developed by: Discussions`<br>
 `Idea by libhalt`<br>
 
-#### Role Description
+Role Description
 The Madmate is a Impostor sided Crewmate. They are unable to kill and do not know who the Impostors are and the Impostors cannot tell them apart from other Crewmates.<br>
 
 __What To Do:__<br>
 Try to get back into the Impostors good graces.<br>
 Act sus. Take suspicion off of Impostors by pretending to fix sabotages, venting, etc.<br>
 
-### Game Options
+Game Options
 
 |     Name     |              Description                 |     Type     |  Default  | 
 | ------------ | ---------------------------------------- | :----------: | :-------: |
@@ -939,13 +943,13 @@ __Win Condition__: Win With Impostors<br>
 `Originally Developed by: 空き瓶/EmptyBottle`<br>
 `Idea by 空き瓶/EmptyBottle`<br>
 
-### Role Description
+Role Description
 The Mad Guardian is an Imposter sided Crewmate who has to do tasks to activate their ability. Madmates do not know who the Impostors are and the Impostors cannot tell who they are from other Crewmates.<br>
 
 __What To Do:__<br>
 Finish tasks to become immune from kills.<br>
 
-### Game Options
+Game Options
 |             Name              |                        Description                       |     Type     |  Default  | 
 | ----------------------------- | -------------------------------------------------------- | :----------: | :-------: |
 | MadGuardian                   | The probability of the MadGuardian appearing             |  Percentage  |    0%     |
@@ -974,14 +978,14 @@ __Win Condition__: Win With Impostors<br>
 `Originally Developed by: そうくん`<br>
 `Idea by そうくん`<br>
 
-#### Role Description
+Role Description
 The Mad Snitch is an Imposter sided Crewmate who has to do tasks to activate their ability. Much like the Snitch, The Mad Snitch must complete tasks to figure out the Imposters to defend them in meetings. They do not know who the Impostors are and the Impostors cannot tell them apart from other Crewmates.<br>
 
 __What To Do:__<br>
 Finish tasks to see who the Impostors are & defend them in meetings.<br>
 Has the option to vent.<br>
 
-### Game Options
+Game Options
 |              Name           |                       Description                      |     Type     |  Default  | 
 | --------------------------- | ------------------------------------------------------ | :----------: | :-------: | 
 | Mad Snitch                  | The probability of the Mad Snitch appearing            |  Percentage  |    0%     |
@@ -1010,10 +1014,10 @@ __Win Condition__: Win With Impostors<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Loonie`<br>
 
-#### Role Description
+Role Description
 The Parasite is an Impostor Sided Killer who is able to kill but doesn't know who the Imposters are and vice versa. The Parasite is able to do everything that a regular imposter can do, and it must work with the Imposters to win together.. If they're still alive, that is. *wink*
 
-### Game Options
+Game Options
 |      Name     |                  Description                  |    Type    |  Default   | 
 | ------------- | --------------------------------------------- | :--------: | :--------: |
 | Parasite      | The probability of the Parasite appearing     | Percentage |    0%      |
@@ -1076,7 +1080,7 @@ _Inside Crafting_: Scrolls through potions<br>
 *Hold pet button long enough that you see the petting animation multiple times.<br>
 **Hold pet button just long enough that you only see the petting animation one time.<br>
 
-#### Role Description
+Role Description
 Alchemist is a jack-of-all-trades crewmate role that collects "ingredients". Ingredients can be found in the following ways:<br>
   • Catalyst - Found by completing tasks<br>
   • Essence of Sight - Found when helping fix lights<br>
@@ -1093,7 +1097,7 @@ If in the crafting menu, the Alchemist can hold down their pet button to exit it
 
 Once the Alchemist has a potion, they can hold down the pet button to use it, consuming it.<br>
 
-## Game Options
+Game Options
 
 |         Name         |                        Description                        |     Type     |  Default  | 
 | -------------------- | --------------------------------------------------------- | :----------: | :-------: |
@@ -1123,12 +1127,12 @@ __Indicatior/Symbols__: Counter Showing Remaining Amount Of Vents They Can Trap<
 `Originally Developed By: Discussions`<br>
 `Idea By: Mek`<br>
 
-#### Role Description
+Role Description
 Use the Vent button to plant a bomb in a vent. This will kill the next player who uses that vent. 
 Bombs last for one round only. Vents will be reset at each meeting.<br><br>
 Be careful! The Bastion can bomb themself by using a vent they've already planted a bomb in.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |        Name         |                       Description                       |     Type     |  Default  | 
 | ------------------- | ------------------------------------------------------- | :----------: | :-------: |
 | Bastion             | The probability of the Bastion appearing                |  Percentage  |    0%     |
@@ -1150,10 +1154,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Det`<br>
 
-#### Role Description
+Role Description
 The first player voted becomes the Bodyguard’s Target. This will not count as a vote. Whenever the Bodyguard’s Target is attacked, the attacker is killed alongside the Bodyguard. The Bodyguard may skip freely before their target is locked in and vote freely after their target has been locked in.<br>
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     |   Default   | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :---------: |
 | Bodyguard                              | The probability of the Bodyguard appearing                                      |  Percentage  |     0%      |
@@ -1175,10 +1179,10 @@ __Indicatior/Symbols__: Invisible Duration Counter<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 The Chameleon can use their Vent button to temporarily turn invisible. Their invisible duration is displayed below their name, and after a fixed duration they will re-appear in their current spot.
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     |  Default | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :------: |
 | Chameleon                              | The probability of the Chameleon appearing                                      |  Percentage  |    0%    |
@@ -1201,10 +1205,10 @@ __Indicatior/Symbols__: Charmed Players Receive Indicator That They've Been Char
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 When the Charmer uses their Pet/Kill button on an impostor or neutral killer, they become charmed and join the crewmates team. Charmed players will know they've been charmed, and lose the ability to kill crewmates.  If the Charmer charms a crewmate, they misfire and die.
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     |   Default  | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :--------: |
 | Charmer                                | The probability of the Charmer appearing                                        |  Percentage  |    0%      |
@@ -1230,10 +1234,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Det`<br>
 
-#### Role Description
+Role Description
 The Crusader works like a living Guardian Angel from Vanilla Amoung Us. Use the Kill button to select a target. This target will be protected from attacks.<br>
 
-### Game Options
+Game Options
 |                 Name                    |                                     Description                                 |     Type     | Default | 
 | --------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :-----: |
 | Crusader                                | The probability of the Crusader appearing                                       |  Percentage  |   0%    |
@@ -1255,10 +1259,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Mek`<br>
 
-#### Role Description
+Role Description
 When the Demolitionist is killed, they bomb the ground, giving the killer a few seconds to find a vent. If the killer does not vent in time, they are bombed. The killer is notified that they have killed the demolitionist by their name/role.<br>
 
-### Game Options
+Game Options
 |     Name      |                 Description                    |     Type     |  Default  | 
 | ------------- | ---------------------------------------------- | :----------: | :-------: |
 | Demolitionist | The probability of the Demolitionist appearing |  Percentage  |    0%     |
@@ -1279,13 +1283,13 @@ __Indicatior/Symbols__: Counter (During Meetings) Showing Number Of Dictates Bef
 `Originally Developed By: そうくん`<br>
 `Idea By: そうくん`
 
-#### Role Description
+Role Description
 Three things happen when the Dictator votes for someone in meeting:<br>
 1. They forcibly end the meeting.<br>
 2. The player they voted for is exiled.<br>
 3. Sacrifice themself in the name of justice (they die) if they have no more dictate votes left.<br>
 
-### Game Options
+Game Options
 |               Name               |                            Description                           |     Type     |  Default  | 
 | -------------------------------- | ---------------------------------------------------------------- | :----------: | :-------: |
 | Dictator                         | The probability of the Dictator appearing                        |  Percentage  |    0%     |
@@ -1308,10 +1312,10 @@ __Indicatior/Symbols__: Cause Of Death Displayed In Meetings<br>
 `Originally Developed By: Town of Host`<br>
 `Idea By: Nebula on the Ship`<br>
 
-#### Role Description
+Role Description
 The Doctor has a portable vitals panel just like the vanilla role, Scientist. Check this regularly to get an approximated time of death. While in meeting (and by closing the chat), the Doctor can see a player’s cause of death in parentheses next to their name.<br>
 
-### Game Options
+Game Options
 |          Name           |                    Description                         |     Type     |  Default  | 
 | ----------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Doctor                  | The probability of the Doctor appearing                |  Percentage  |    0%     |
@@ -1333,12 +1337,12 @@ __Indicatior/Symbols__: "RB" Indicator On Roleblocked Player<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Loonie`<br>
 
-#### Role Description
+Role Description
 Use the Pet button to roleblock<br>
 Role blocks prevent kills, reports, and venting.<br>
 Cannot roleblock The Glitch.<br>
 
-### Game Options
+Game Options
 |            Name               |                      Description                       |     Type     |    Default    | 
 | ----------------------------- | ------------------------------------------------------ | :----------: | :-----------: |
 | Escort                        | The probability of the Escort appearing                |  Percentage  |      0%       |
@@ -1359,10 +1363,10 @@ __Indicatior/Symbols__: Text Cooldown Displaying Time Until Able to Escape & Unt
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 First use Pet button to mark a location, then after a set cooldown, you can re-use the Pet button to teleport back to your marked location. This will then put the mark ability back on cooldown.
 
-### Game Options
+Game Options
 |            Name               |                      Description                       |     Type     | Default | 
 | ----------------------------- | ------------------------------------------------------ | :----------: | :-----: |
 | Ex-Convict                    | The probability of the Ex-Convict appearing            |  Percentage  |    0%   |
@@ -1384,10 +1388,10 @@ __Indicatior/Symbols__: Bloom Counter On Seeded Players & Plant Bloom Cooldown C
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 Use your Pet button to plant a seed on a player. After a set period of time, that player's "bloom counter" will increase. After a set number of blooms, use your pet button to reveal that player's role. After a player's role has been revealed, you can continue to reveal it to the nearest player by using the pet button on the same player.
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                           |     Type     |  Default  | 
 | -------------------------------------- | ----------------------------------------------------------------------------------------- | :----------: | :-------: |
 | Herbalist                              | The probability of the Herbalist appearing                                                |  Percentage  |     0%    |
@@ -1411,7 +1415,7 @@ __Indicatior/Symbols__: Player's Name Changes Based On "Good" or "Bad"<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the Pet button to investigate if the player is good or bad. In general, red is bad & green is good.<br>
 
 __*Red = Bad*__ <br>
@@ -1429,7 +1433,7 @@ __*Green = Good*__ <br>
  - __Crewmate Killing__ (predetermined by host)<br>
  - __Madmate__ (predetermined by host)<br><br>
 
-### Game Options
+Game Options
 |          Name            |                          Description                             |    Type    |  Default  | 
 | ------------------------ | ---------------------------------------------------------------- | :--------: | :-------: |
 | Investigator             | The probability of the Investigator appearing                    | Percentage |     0%    |
@@ -1488,10 +1492,10 @@ __Indicatior/Symbols__: Counter Showing Number of Pocket Meetings<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: The Other Roles`<br>
 
-#### Role Description
+Role Description
 Mayor’s vote is counted multiple times (predetermined by the host in settings). Depending on the options, they can call emergency meetings by using the Pet button. Additionally, there's an option where Mayor has to reveal before gaining additional votes (reveal by voting yourself)<br>
 
-### Game Options
+Game Options
 |         Name           |                       Description                       |     Type     |  Default  | 
 | ---------------------- | ------------------------------------------------------- | :----------: | :-------: |
 | Mayor                  | The probability of the Mayor appearing                  |  Percentage  |    0%     |
@@ -1514,10 +1518,10 @@ __Indicatior/Symbols__: None<br>
 
 `Originally Developed By: Innersloth`<br>
 
-#### Role Description
+Role Description
 The Mechanic can use vents to travel around the map. They are restricted by the Vent Use Cooldown & Max Time In Vents Options used for vanilla Engineer. The Mechanic is a renamed Engineer from vanilla Among Us.<br>
 
-### Game Options
+Game Options
 |           Name             |                           Description                       |     Type     |  Default  | 
 | -------------------------- | ----------------------------------------------------------- | :----------: | :-------: |
 | Mechanic                   | The probability of the Mechanic appearing                   |  Percentage  |    0%     |
@@ -1539,10 +1543,10 @@ __Indicatior/Symbols__: Small "+" Mark Showing Shielded Player<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 The Medic is able to vote a player to shield. Based on host's options, the Medic may be able to change their protected player during following meetings.
 
-### Game Options 
+Game Options 
 |             Name               |                           Description                       |     Type     |   Default   | 
 | ------------------------------ | ----------------------------------------------------------- | :----------: | :---------: |
 | Medic                          | The probability of the Medic appearing                      |  Percentage  |     0%      |
@@ -1563,11 +1567,11 @@ __Indicatior/Symbols__: Medium <br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the Report button to report a body.<br>
 In meeting chat, the Medium will receive a message revealing the role of the reported player's killer. Medium can only see killer's role if they reported the body themselves. Depending on host's settings, they may also see an arrow pointing to bodies.<br>
 
-### Game Options 
+Game Options 
 |             Name               |                           Description                       |     Type     |  Default  | 
 | ------------------------------ | ----------------------------------------------------------- | :----------: | :-------: |
 | Medium                         | The probability of the Medium appearing                     |  Percentage  |    0%     |
@@ -1588,10 +1592,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 When a player is killed, Mystic receives a single flash and alert. It is very similar to when the reactor is sabotaged. Use this alert to estimate time of death.
 
-### Game Options
+Game Options
 |         Name         |                      Description                       |     Type     |  Default  | 
 | -------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Mystic               | The probability of the Mystic appearing                |  Percentage  |    0%     |
@@ -1613,10 +1617,10 @@ __Indicatior/Symbols__: None<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 Finish tasks to gain vision. Depending on the host's options, you may gain a small vision boost upon completing each task, or, a large vision boost when all tasks have been complete.<br>
 
-### Game Options
+Game Options
 |               Name                       |                              Description                                            |     Type     |  Default  | 
 | ---------------------------------------- | ----------------------------------------------------------------------------------- | :----------: | :-------: |
 | Observer                                 | The probability of the Observer appearing                                           |  Percentage  |    0%     |
@@ -1642,10 +1646,10 @@ __Indicatior/Symbols__: After the Oracle dies, the targeted player will have the
 `Originally Developed By: Discussions`<br>
 `Idea By: Det`<br>
 
-#### Role Description
+Role Description
 The first player voted by the Oracle becomes the Oracle’s Target. This will not count as a vote. When the Oracle dies, the Target’s role is revealed to everyone. The Oracle may skip freely before their target is locked in and vote freely after their target has been locked in. The Oracle can choose to reveal their own role if they wish by voting themselves.<br>
 
-### Game Options
+Game Options
 |   Name  |                     Description                        |     Type     |  Default  | 
 | ------- | ------------------------------------------------------ | :----------: | :-------: |
 | Oracle  | The probability of the Oracle appearing                |  Percentage  |    0%     |
@@ -1664,10 +1668,10 @@ __Indicatior/Symbols__: None<br>
 
 `Originally Developed By: Innersloth`<br>
 
-#### Role Description
+Role Description
 The Physicists have a portable vitals monitor that can be accessed anywhere on the map. The Physicist is a renamed Scientist from vanilla Amoung Us.<br>
 
-### Game Options
+Game Options
 |          Name           |                        Description                        |     Type     |  Default  | 
 | ----------------------- | --------------------------------------------------------- | :----------: | :-------: |
 | Physicist               | The probability of the Physicist appearing                |  Percentage  |    0%     |
@@ -1690,10 +1694,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea By: Loonie`
 
-#### Role Description
+Role Description
 The Psychic has the ability to see potential evils during a meeting. Three players will be highlighted in red, at least one of them is evil. The number of players highlighted can be adjusted by the host.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |              Name             |                      Description                                  |    Type    |  Default  | 
 | ----------------------------- | ----------------------------------------------------------------- | :--------: | :-------: |
 | Psychic                       | The probability of the Psychic appearing                          | Percentage |    0%     |
@@ -1715,10 +1719,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: 空き瓶/EmptyBottle`<br> 
 `Idea By: 空き瓶/EmptyBottle (SabotageMaster)`
 
-#### Role Description
+Role Description
 Repairman can fast-fix sabotages that typically require two players (e.g. reactor) on their own. Lights can be fixed by touching a single lever. Opening a door in Polus or The Airship will open all the linked doors.<br>
 
-### Game Options
+Game Options
 |            Name           |                   Description                 |     Type     |  Default  | 
 | ------------------------- | --------------------------------------------- | :----------: | :-------: |
 | Repairman                 | The probability of the Repairman appearing    |  Percentage  |    0%     |
@@ -1748,10 +1752,10 @@ __Indicatior/Symbols__: Counter showing number of bullets<br>
 `Originally Developed By: Town of Host` <br>
 `Idea From: Woodi-dev`
 
-#### Role Description
+Role Description
 The Sheriff can kill Impostors. Be Careful! The Sheriff will misfire (kill themself) if they shoot a crewmate or a neutral not allowed by host. Additionally (depending on settings) they may have no tasks.<br>
 
-### Game Options
+Game Options
 |           Name           |                           Description                        |         Type        |  Default  | 
 | ------------------------ | ------------------------------------------------------------ | :-----------------: | :-------: |
 | Sheriff                  | The probability of the Sheriff appearing                     |      Percentage     |    0%     |
@@ -1776,10 +1780,10 @@ __Indicatior/Symbols__: ⚠ indicator when on task threshold<br>
 `Originally Developed By: Town of Host`<br>
 `Idea From: The Other Roles`<br>
 
-#### Role Description
+Role Description
 The Snitch can see Impostors (has option to see any neutral killers as well) once tasks are complete. When the Snitch has a certain number of tasks left (predetermined based on host's settings), they will be revealed to the killers with a ⚠ indicator. Depending on the settings, when their tasks are completed, the Snitch may also see arrows pointed in the direction of each player they're tracking.<br>
 
-### Game Options
+Game Options
 |               Name               |                              Description                              |     Type     |  Default  | 
 | -------------------------------- | --------------------------------------------------------------------- | :----------: | :-------: |
 | Snitch                           | The probability of the Snitch appearing                               |  Percentage  |    0%     |
@@ -1807,10 +1811,10 @@ __Indicatior/Symbols__: None<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 Finish tasks to gain a speed boost! Depending on the host's options, you may gain a small speed boost (possibly temporarily depending on settings) after completing singular tasks, or, get a large speed boost after reaching a task-threshold.
 
-### Game Options
+Game Options
 |                 Name                   |                                         Description                                     |     Type     |  Default  | 
 | -------------------------------------- | --------------------------------------------------------------------------------------- | :----------: | :-------: |
 | Speedrunner                            | The probability of the Speedrunner appearing                                            |  Percentage  |    0%     |
@@ -1834,10 +1838,10 @@ __Indicatior/Symbols__: None<br>
 
 `Idea From: Town of Us Reactivated`
 
-#### Role Description
+Role Description
 The first two players you vote each meeting will have their votes swapped. After voting those players, you may vote as normal. Alternatively, you can skip at the start and continue to normal voting.
 
-### Game Options
+Game Options
 |      Name      |                       Description                       |     Type     |  Default  | 
 | -------------- | ------------------------------------------------------- | :----------: | :-------: |
 | Swapper        | The probability of the Swapper appearing                |  Percentage  |    0%     |
@@ -1857,10 +1861,10 @@ __Indicatior/Symbols__: Arrow Pointing Towards Tracked Player<br>
 
 `Idea From: Town of Us Reactivated`
 
-#### Role Description
+Role Description
 Once per meeting, select a player to track. You will have an arrow pointing towards that player until they die. If enabled, you may also use your pet button to temporarily track all dead bodies.
 
-### Game Options
+Game Options
 |               Name              |                       Description                       |     Type     |  Default  | 
 | ------------------------------- | ------------------------------------------------------- | :----------: | :-------: |
 | Tracker                         | The probability of the Tracker appearing                |  Percentage  |    0%     |
@@ -1885,10 +1889,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea From: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the Pet button and cause two random players to switch places. Make sure you have enough for the pet animation.<br>
 
-### Game Options
+Game Options
 |        Name          |                           Description                       |     Type     |  Default  | 
 | -------------------- | ----------------------------------------------------------- | :----------: | :-------: |
 | Transporter          | The probability of the Transporter appearing                |  Percentage  |    0%     |
@@ -1910,10 +1914,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: そうくん`<br>
 `Idea By: 宿主ランニング`<br>
 
-#### Role Description
+Role Description
 Upon death, Trapster freezes their killer in place for a few seconds.<br>
 
-### Game Options
+Game Options
 |           Name          |                        Description                     |     Type     |  Default  | 
 | ----------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Trapster                | The probability of the Trapster appearing              |  Percentage  |    0%     |
@@ -1935,10 +1939,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: Discussions`<br>
 `Idea From: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 When the Veteran is attacked while on Alert, the attack will backfire resulting in the attacker's death. Use the Pet button to activate the Veteran's ability. Pro Tip - Make sure you have enough room for the Pet animation!<br>      
 
-### Game Options
+Game Options
 |         Name           |                             Description                             |     Type     |  Default  | 
 | ---------------------- | ------------------------------------------------------------------- | :----------: | :-------: |
 | Veteran                | The probability of the Veteran appearing                            |  Percentage  |    0%     |
@@ -1964,10 +1968,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed By: たんぽぽ`<br>
 `Idea From: Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Vigilante is a nice guesser and part of the crewmate team. While in meeting the Vigilante's first vote locks in the player they're going to guess. Then the Vigilante uses a chat command to guess the role (i.e. /r [role]). The Vigilante's second guess locks in the guess. The Vigilante suicides if they misguess.<br>
 
-### Game Options
+Game Options
 |         Name           |                             Description                             |     Type     |  Default  | 
 | ---------------------- | ------------------------------------------------------------------- | :----------: | :-------: |
 | Vigilante              | The probability of the Vigilante appearing                          |  Percentage  |    0%     |
