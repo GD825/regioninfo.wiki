@@ -530,10 +530,10 @@ __Indicatior/Symbols__: None<br>
 
 `Originally Developed by: Innersloth`<br>
 
-#### Role Description 
+Role Description 
 The Morphling can shapeshift themselves into any player that was still alive at the end of the last meeting. It is a renamed Shapeshifter role in vanilla Among Us.<br>
 
-### Game Options
+Game Options
 |         Name        |                     Description                       |     Type     |  Default  | 
 | ------------------- | ----------------------------------------------------- | :----------: | :-------: |
 | Morphling           | The probability of the Morphling appearing            |  Percentage  |    0%     |
@@ -555,17 +555,17 @@ __Indicatior/Symbols__: Text indicator Displaying Current Mode<br>
 `Originally Developed by: Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Ninja Ability Activation: Shapeshift Button
+Ninja Ability Activation: Shapeshift Button
 Use Kill Button while shifted to mark target. When the Ninja unshifts, they will be teleported to their target and complete the kill. Use Kill Button while unshifted to kill normally. Shapeshift duration and cooldown is infinite.<br>
 
-#### Ninja Ability Activation: Pet Button
+Ninja Ability Activation: Pet Button
 Use Pet Button to mark target. Use Pet Button again to teleport to the target and execute the kill. Make sure you have enough room for the pet animation. Use Kill Button like normal if you haven't used the Pet Button to mark a target yet.<br>
 
-#### Players Teleport to Ninja
+Players Teleport to Ninja
 With this option the Ninja no longer teleports to the target. Instead, the target is teleported to the Ninja where the kill will be executed.<br>
 
 
-### Game Options 
+Game Options 
 |           Name            |                     Description                         |    Type    |  Default   | 
 | ------------------------- | ------------------------------------------------------- | :--------: | :--------: |
 | Ninja                     | The probability of the Ninja appearing                  | Percentage |    0%      |
@@ -587,10 +587,10 @@ __Indicatior/Symbols__: Counter Displaying Current Vote Increase<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Discussions`<br>
 
-#### Role Description
+Role Description
 The Pickpocket is an Impostor who steals the votes of players they kill. These votes stack up, which can make the Pickpocket very powerful.<br>
 
-### Game Options
+Game Options
 |             Name            |                         Description                          |    Type    |  Default   | 
 | --------------------------- | ------------------------------------------------------------ | :--------: | :--------: |
 | Pickpocket                  | The probability of the Pickpocket appearing                  | Percentage |    0%      |
@@ -615,10 +615,10 @@ __Indicatior/Symbols__: "◆" Indicator On Puppeted Players<br>
 `Originally Developed by: Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 The Puppeteer can control a player and force them to kill the next non-impostor they come near. Use the Kill button next to a player to gain control over them. If the killed player has an ability that activates upon death, the effect will land on the controlled player instead of the Puppeteer. It is not possible for puppeteer to perform a normal kill.<br>
 
-### Game Options 
+Game Options 
 |   Name    |                Description                 |    Type    |  Default   | 
 | --------- | ------------------------------------------ | :--------: | :--------: |
 | Puppeteer | The probability of the Puppeteer appearing | Percentage |    0%      |
@@ -638,10 +638,10 @@ __Indicatior/Symbols__: Timer Showing When Serial Killer Is Going To Suicide<br>
 `Originally Developed by: Town of Host`<br>
 `Idea by Town of Host`<br>
 
-#### Role Description
+Role Description
 Has a reduced Kill-Cooldown (determined by host). Kill players before cooldown expires to avoid suicide.
 
-### Game Options
+Game Options
 |              Name             |                        Description                       |    Type    |  Default   | 
 | ----------------------------- | -------------------------------------------------------- | :--------: | :--------: |
 | Serial Killer                 | The probability of the Serial Killer appearing           | Percentage |    0%      |
@@ -664,13 +664,13 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: こう。`<br>
 `Idea by Nebula on the Ship`<br>
 
-#### Normal Sniper Mode
+ Normal Sniper Mode
 Use Shapeshift button to shift into another player. Take 1-2 steps in the direction you want to fire. Unshift to shoot. A bullet will travel in that direction until it kills a player. When out of bullets, Sniper turns to normal impostor role.<br>
 
-#### Load Bullet Mode
+ Load Bullet Mode
 Use Pet Button to load a bullet and get ready to shoot. Make sure you have enough room to use your pet button. To shoot, the Sniper must take a few steps in the direction they aim to shoot, and then shapeshift.<br>
 
-### Game Options
+Game Options
 |          Name          |                         Description                              |    Type    |      Default       | 
 | ---------------------- | ---------------------------------------------------------------- | :--------: | :----------------: |
 | Sniper                 | The probability of the Sniper appearing                          | Percentage |         0%         |
@@ -682,9 +682,9 @@ Use Pet Button to load a bullet and get ready to shoot. Make sure you have enoug
 | ┣ Load Bullet Cooldown | The cooldown between loading bullets                             |    Time    |        17.5        | 
 | ┗ Max Loaded Bullets   | How many bullets you may load in one round                       |   Number   |          1         |
 
-#### Precise Shooting: OFF<BR>
+ Precise Shooting: OFF<BR>
 ![off](https://cdn.discordapp.com/attachments/1028575028092084315/1061378165974515752/Untitled155_20230108014453.png)<BR>
-#### Precise Shooting: ON<BR>
+ Precise Shooting: ON<BR>
 ![on](https://cdn.discordapp.com/attachments/1028575028092084315/1061378166402318426/Untitled155_20230108014306.png)<BR>
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -701,10 +701,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description 
+Role Description 
 A normal impostor that can go invisible when entering a vent. While invisible, the Swooper can do all normal things (kill, sabotage, vent). Be careful! Depending on the host's options you may be revealed when killing another player.<br>
 
-### Game Options 
+Game Options 
 |               Name            |                         Description                              |    Type    | Default | 
 | ----------------------------- | ---------------------------------------------------------------- | :--------: | :-----: |
 | Sniper                        | The probability of the Swooper appearing                         | Percentage |    0%   |
@@ -729,10 +729,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: integral, しゅー, そうくん, ゆりの`<br>
 `Idea by みぃー`<br>
 
-#### Role Description
+Role Description
 Killing a player decreases meeting/voting time. Option: When TimeThief is expelled or killed, time is restored back to normal.<br>
 
-### Game Options
+Game Options
 |              Name              |                              Description                                     |    Type    |  Default   | 
 | ------------------------------ | ---------------------------------------------------------------------------- | :--------: | :--------: |
 | Time Thief                     | The probability of the Time Thief appearing                                  | Percentage |     0%     |
@@ -755,10 +755,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Town of Host`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 The Vampire bites it's targets, resulting in a delayed kill. The bitten player will die after several seconds or when the next meeting is called. If the vampire bites [Bait](#Bait), the player will die immediately and a self-report will be forced.<br>
 
-### Vampiress 
+ Vampiress 
 
 <img align="right" width="" height="200" src="https://media.discordapp.net/attachments/1034687568643641354/1118604102541267154/image.png?width=1193&height=671">
 
@@ -770,10 +770,10 @@ __Indicatior/Symbols__: Text Indicator Showing Current Mode<br>
 `Originally Developed by: Discussions`<br>
 `Idea by shiftyrose`<br>
 
-#### Vampiress Role Description 
+ Vampiress Role Description 
 The Vampiress works exactly like the [Vampire](#vampire) with one exception, it can also make direct kills. Use the Pet Button to switch between Bites and Kills.<br>
 
-### Game Options
+Game Options
 |      Name       |                 Description                 |    Type    |  Default   | 
 | --------------- | ------------------------------------------- | :--------: | :--------: |
 | Vampire         | The probability of the Vampire appearing    | Percentage |    0%      |
@@ -799,10 +799,10 @@ __Indicatior/Symbols__: None<br>
 `Originally Developed by: Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 Use the Kill Button to curse a Player. The next time the Warlock shapeshifts, the cursed player will kill the nearest person. The Warlock may kill normally while shapeshifted. Be Careful! Cursed players can kill Impostors (and even the Warlock themself!).<br>
 
-### Game Options
+Game Options
 |              Name               |                Description               |    Type    |  Default   | 
 | ------------------------------- | ---------------------------------------- | :--------: | :--------: |
 | Warlock                         | The probability of the Warlock appearing | Percentage |    0%      |
@@ -824,10 +824,10 @@ __Indicatior/Symbols__: Cross On Cursed Players <br>
 `Originally Developed by: Town of Host`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 Alternate between curses and killing by utilizing the Kill Button. Players who are cursed by the Witch will be seen with a cross during the meeting. If the Witch is not voted off during this meeting, the cursed player dies. Regular kill self-reports [Bait](#Bait). Curse does not self-report [Bait](#Bait).<br>
 
-### Game Options
+Game Options
 |           Name            |                           Description                       |    Type    |  Default   | 
 | ------------------------- | ----------------------------------------------------------- | :--------: | :--------: |
 | Witch                     | The probability of the Witch appearing                      | Percentage |     0%     |
@@ -849,10 +849,10 @@ __Indicatior/Symbols__: None <br>
 `Originally Developed by: Discussions`<br>
 `Idea by Discussions`<br>
 
-#### Role Description
+Role Description
 The Yin Yanger is an Impostor with the ability to make two crewmates kill each other. Use the Kill button to tag two players. When they come within kill distance, they will kill each other. Yin Yanger can kill normally once targets have been set.<br>
 
-### Game Options
+Game Options
 |        Name       |                  Description                 |    Type    |  Default   | 
 | ----------------- | -------------------------------------------- | :--------: | :--------: |
 | Yin Yanger        | The probability of the Yin Yanger appearing  | Percentage |    0%      |
