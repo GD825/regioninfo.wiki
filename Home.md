@@ -74,9 +74,23 @@ Click on Role Type on The Right Side to Find Role Info
 <details>
   <summary>Neutral Killing</summary>
 
-  * [Assassin](https://github.com/GD825/regioninfo/wiki/Impostors#assassin)
-  * [Blackmailer](https://github.com/GD825/regioninfo/wiki/Impostors#blackmailer)
-  * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+  * [Agitater](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#agitater)
+  * [Arsonist](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#arsonist)
+  * [Blood Knight](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#blood-knight)
+* [Death Knight](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#necromancer)
+* [Demon](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#demon)
+* [Egoist](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#egoist)
+* [Hitman](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#hitman)
+* [Jackal](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#jackal)
+* [Juggernaut](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#juggernaut)
+* [Marksman](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#marksman)
+* [Necromancer](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#necromancer)
+* [Occulist](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#occultist)
+* [Pelican](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#pelican)
+* [Plague Bearer](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#plague-bearer)
+* [Retributionist](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#retributionist)
+* [The Glitch](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#the-glitch)
+* [Werewolf](https://github.com/GD825/regioninfo/wiki/Neutral-Killing#werewolf)
 </details>
 
 <details>
