@@ -1993,10 +1993,10 @@ __Win Condition__: Be The Last Man Standing<br>
 `Originally Developed by: Discussions`<br>
 `Idea by Aaron Stuart`<br>
 
-#### Role Description
+Role Description
 As an AgiTater your goal is to give your bomb to another player using your kill button. Once another player is in range, the bomb will automatically be passed to them. This continues until a meeting is called (or optionally after a duration) where the last person holding the bomb is then eliminated.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |            Name              |                                    Description                                 |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------------ | :----------: | :-------: |
 | AgiTater                     | The probability of the AgiTater appearing                                      |  Percentage  |    0%     |
@@ -2024,7 +2024,7 @@ __Win Condition__: Douse & Ignite All Living Players<br>
 `Originally Developed by Discussions`
 `Idea by TOR`
 
-#### Role Description
+Role Description
 Use the Kill button repeatedly next to a player to douse oil onto them. The player is doused when they are marked by a full orange circle. To win, douse all players and ignite them by using the Pet button.<br>
 
 ### Game Options
@@ -2049,10 +2049,10 @@ __Win Condition__: Solo (be the last killer alive) <br>
 `Originally Developed by Discussions`
 `Idea by Mek`
 
-#### Role Description
+Role Description
 Each kill the Bloodknight does will protect them from attacks for a few seconds.<br>
 
-### Game Options
+Game Options
 |            Name              |                            Description                           |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------------- | :----------: | :-------: |
 | Blood Knight                 | The probability of the Blood Knight appearing                    |  Percentage  |    0%     |
@@ -2076,10 +2076,10 @@ __Win Condition__: Solo (be the last player alive)<br>
 
 `Idea by KARPED1EM`
 
-#### Role Description
+Role Description
 Demon is a neutral killing role whose goal is to kill all other players. When Demon is in the game all players spawn in with a green health bar over their heads. When the Demon attacks a player, their health bar will drop some health points. After fully reducing a player's health bar, that player will die. When Demon gets attacked, their health bar also decreases. The Demon heals some health when they kill players.
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     |  Default  | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :-------: |
 | Demon                                  | The probability of the Demon appearing                                          |  Percentage  |    0%     |
@@ -2103,10 +2103,10 @@ __Win Condition__: Must Be Final Impostor<br>
 `Originally Developed by そうくん`<br>
 `Original Idea by しゅー`<br>
 
-#### Role Description
+Role Description
 Kill as a normal Impostor on the Impostor team . . . but the Egoist is a traitor to the Impostors. Use Impostor-Seeing attribute to get them voted out (end game) and achieve a solo win. Impostors can kill but cannot see Egoist, Egoist can see but cannot kill Impostors.<br>
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Egoist                       | The probability of the Egoist appearing                    |  Percentage  |    0%     |
@@ -2129,10 +2129,10 @@ __Win Condition__: Stay Alive Until The End To Win<br>
 `Originally Developed by Discussions`<br>
 `Idea by Loonie`<br>
 
-#### Role Description
+Role Description
 Stay Alive! Hitman can win with most teams so long as they are alive at the end of the game. Use Kill button on anyone without consequence. Host can choose whether Hitman wins with Executioner/Jester.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Hitman                       | The probability of the Hitman appearing                    |  Percentage  |    0%     |
@@ -2154,10 +2154,10 @@ __Win Condition__: Eliminate All Players to Win<br>
 
 `Originally Developed by 空き瓶/EmptyBottle`<br>
 
-#### Role Description
+Role Description
 Kill everyone, including impostors, and be the last player standing.
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Jackal                       | The probability of the Jackal appearing                    |  Percentage  |    0%     |
@@ -2183,10 +2183,10 @@ __Win Condition__: Kill Everyone & Be Last Player Alive<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 The Juggernaut starts with a higher kill cooldown, but with every kill, their cooldown decreases. They must kill everyone, including impostors, and be the last person standing.
 
-### Game Options
+Game Options
 |            Name              |                                 Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------ | :----------: | :-------: |
 | Juggernaut                   | The probability of the Juggernaut appearing                              |  Percentage  |    0%     |
@@ -2213,10 +2213,10 @@ __Win Condition__: Be The Last Player Alive<br>
 `Originally Developed by Discussions`<br>
 `Idea by WaW`<br>
 
-#### Role Description
+Role Description
 The Marksman gets a longer kill distance for each kill they make.<br>
 
-### Game Options
+Game Options
 |             Name               |                                 Description                            |     Type     |  Default  | 
 | ------------------------------ | ---------------------------------------------------------------------- | :----------: | :-------: |
 | Marksman                       | The probability of the Marksman appearing                              |  Percentage  |    0%     |
@@ -2244,13 +2244,13 @@ __Win Condition__: Convert Roles to the Undead<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 The Necromancer is the main recruiter for the Undead faction. The first person it kills will become a Deathknight. With the help of the Deathknight, they must work together to convert others to the Undead. If the Necromancer were to die, The Deathknight would turn into Necromancer.<br>
 
-#### Deathknight Role Description
+Deathknight Role Description
 The Deathknight must help the Necromancer convert players to the Undead. By using your pet button by someone who the Necromancer had used their kill button on, they will be converted. There can only be one Deathknight at a time, and if the Necromancer dies, the Deathknight will be the new Necromancer.<br>
 
-### Game Options 
+Game Options 
 |             Name               |                                   Description                                 |     Type     |    Default    | 
 | ------------------------------ | ----------------------------------------------------------------------------- | :----------: | :-----------: |
 | Necromancer                    | The probability of the Necromancer appearing                                  |  Percentage  |      0%       |
@@ -2276,10 +2276,10 @@ __Win Condition__: Curse & Kill Everyone & Be Last Player Alive<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 The Occultist's Kill/Curse Button alternates between cursing and killing players. Players will who are cursed by the Occultist will be seen with a cross during the meeting. If the Occultist is not voted off during this meeting, the cursed player dies. Regular kill self-reports Bait.\nSpell does not self-report Bait.<br>
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Occultist                    | The probability of the Occultist appearing                 |  Percentage  |    0%     |
@@ -2300,10 +2300,10 @@ __Win Condition__: Gulp All Players For A Solo Win<br>
 
 `Idea by Goose Goose Duck`<br>
 
-#### Role Description
+Role Description
 The Pelican gulps players by using their kill button. Gulped players are teleported out of the map and are unable to interact with the game (including Sabotages). Upon a meeting being called, all gulped players will instantly die. If the Pelican dies or disconnects, all gulped players will return to where the Pelican last was.
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     |  Default  | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :-------: |
 | Pelican                                | The probability of the Pelican appearing                                        |  Percentage  |    0%     |
@@ -2327,10 +2327,10 @@ __Win Condition__: None (must become Pestilence)<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the Kill button to infect everyone. Once everyone is infected, the Plague Bearer turns into Pestilence.
 
-### Pestilence
+ Pestilence
 
 <img align="right" width="" height="200" src="https://media.discordapp.net/attachments/1034687568643641354/1118606722244821022/image.png?width=1193&height=671">
 
@@ -2342,10 +2342,10 @@ __Win Condition__: Kill Everyone & Be The Last Player Alive<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Pestilence Role Description
+ Pestilence Role Description
 Plague Bearer becomes Pestilence when they finish infecting all players. Pestilence cannot be killed (for the most part). Anyone who tries to kill the pestilence will backfire instead. Pestilence can be voted off or killed indirectly (like Warlock or Puppeteer).
 
-### Game Options
+Game Options
 |          Name             |                            Description                             |     Type     |  Default  | 
 | --------------------------| ------------------------------------------------------------------ | :----------: | :-------: |
 | Plague Bearer             | The probability of the Plague Bearer appearing                     |  Percentage  |    0%     |
@@ -2372,10 +2372,10 @@ __Win Condition__: Be The Last Player Alive<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 The Retributionist is a Neutral Killer with a twist. If the Retributionist were to ever die, It would have x seconds (Time configured by Host) to find their killer and kill them to come back to life. the Retributionist can come back multiple times, depending on host's settings.
 
-### Game Options
+Game Options
 |            Name              |                               Description                               |     Type     |  Default  | 
 | ---------------------------- | ----------------------------------------------------------------------- | :----------: | :-------: |
 | Retributionist               | The probability of the Retributionist appearing                         |  Percentage  |    0%     |
@@ -2398,10 +2398,10 @@ __Win Condition__: Be The Last Player Alive<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the Kill button to Hack or Kill players. The Pet button can be used to switch between hacking and killing. Hacking prevents a player from using their buttons (report, vent, kill, sabotage).
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |    Default    | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-----------: |
 | The Glitch                   | The probability of the Glitch appearing                    |  Percentage  |      0%       |
@@ -2422,11 +2422,11 @@ __Win Condition__: Be The Last Player Alive<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use Pet button to begin a rampage and kill with a shorter Kill Cooldown.<br><br>
 NOTE: Werewolf can only kill during rampage!<br>
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Werewolf                     | The probability of the Werewolf appearing                  |  Percentage  |    0%     |
@@ -2455,7 +2455,7 @@ __Win Condition__: Wins With The Team They Joined Or Crewmates (if chosen)<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 
 The Amnesiac reports a body to join the player's team.<br>
 
@@ -2477,10 +2477,10 @@ __Win Condition__: Determined In Settings<br>
 
 `Idea by Town of Us Reactivated`<br>
 
-#### Amalgamation Role Description 
+Amalgamation Role Description 
 The Amalgamation gains (becomes) the abilities of every player they report.<br>
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |   Default   | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :---------: |
 | Amnesiac                     | The probability of the Amnesiac appearing                                 |  Percentage  |     0%      |
@@ -2506,11 +2506,11 @@ __Win Condition__: Win's With Killer's Team<br>
 
 `Original Role & Idea by Tealeaf/단풍잎`<br>
 
-#### Role Description
+Role Description
 As Copycat, the first time you get attacked you'll change faction & role. If you were attacked by an impostor, you're now an impostor. If by a solo killer, then you're also a solo killer.<br>
 Depending on the host's options, you may gain their 'progress' as well.
 
-### Game Options
+Game Options
 |                Name                 |                              Description                          |     Type     |  Default  | 
 | ----------------------------------- | ----------------------------------------------------------------- | :----------: | :-------: |
 | Copycat                             | The probability of the Copycat appearing                          |  Percentage  |    0%     |
@@ -2533,10 +2533,10 @@ __Win Condition__: Get Target Voted Off To Win<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Executioner’s Target is marked with a black name & win if their target is voted out. If the target dies before being voted out, the Executioner changes their Role and becomes Crewmate, Jester, or Opportunist according to a game option. If the target is the Jester, the Executioner can be an additional winner.
 
-### Game Options
+Game Options
 |            Name              |                             Description                            |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------ | :----------: | :-------: |
 | Executioner                  | The probability of the Executioner appearing                       |  Percentage  |    0%     |
@@ -2559,10 +2559,10 @@ __Win Condition__: Fix Sabotages to Win<br>
 `Originally Developed by Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 As a Hacker, your goal is earn a number of points by fixing sabotages. You have the powers of a Repairman. Each sabotage fixed earns you one point.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Hacker                       | The probability of the Hacker appearing                    |  Percentage  |    0%     |
@@ -2593,10 +2593,10 @@ __Win Condition__: Get Voted Off<br>
 `Originally Developed by Town of Host`
 `Idea by libhalt`
 
-#### Role Description
+Role Description
 Jester gets a solo win if they can be voted out. Troll players in meetings, act sus in game.<br>
 
-### Game Options
+Game Options
 |                  Name                  |                       Description                      |     Type     |  Default  | 
 | -------------------------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Jester                                 | The probability of the Jester appearing                |  Percentage  |    0%     |
@@ -2620,10 +2620,10 @@ __Win Condition__: Remain Alive Until Game End<br>
 `Originally Developed by Town of Host`
 `Idea by The Other Roles: GM Edition`
 
-#### Role Description
+Role Description
 Regardless of the game outcome, Opportunist wins if they survive to the end of the match.<br>
 
-### Game Options
+Game Options
 |            Name              |                          Description                       |     Type     |  Default  | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Opportunist                  | The probability of the Oppotunist appearing                |  Percentage  |    0%     |
@@ -2643,10 +2643,10 @@ __Win Condition__: Complete Tasks To Win <br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 The Phantom cannot die until a set number of tasks (predetermined by host in settings) have been completed. When they are on their final tasks, everyone gets an arrow pointing straight toward them. Kill the Phantom before they finish tasks to stop them.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |               Name                |                                                 Description                                            |     Type     |  Default  | 
 | --------------------------------- | ------------------------------------------------------------------------------------------------------ | :----------: | :-------: |
 | Phantom                           | The probability of the Phantom appearing                                                               |  Percentage  |    0%     |
@@ -2673,10 +2673,10 @@ __Win Condition__: Deliver All Messages & Avoid Getting Voted Out <br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description (incomplete)
+Role Description (incomplete)
 Complete tasks to receive Target information (arrows pointing to Target is an option for this role). Once Target is obtained (indicated by black name) Postman must deliver their message (touch the Target). Complete another task to get a new Target. Doing this before the last target's mail is delivered, results in suicide. The Postman will be revealed during the first meeting after they have completed deliveries to all living players. If the living players do not eject the Postman during this meeting, the Postman wins.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |            Name              |                          Description                       |     Type     |     Default     | 
 | ---------------------------- | ---------------------------------------------------------- | :----------: | :-------------: |
 | Postman                      | The probability of the Postman appearing                   |  Percentage  |        0%       |
@@ -2702,10 +2702,10 @@ __Win Condition__: Wins With Faction They Convert To<br>
 `Originally Developed by Discussions`<br>
 `Idea by The Other Roles: GM Edition`<br>
 
-#### Role Description
+Role Description
 The Schrödinger's Cat changes their affiliation with each attack against them! Win with the faction you convert into, but be careful! Cats only have so many lives!
 
-### Game Options
+Game Options
 |                 Name                   |                                     Description                                 |     Type     | Default | 
 | -------------------------------------- | ------------------------------------------------------------------------------- | :----------: | :-----: |
 | Schrödinger's Cat                      | The probability of the Schrödinger's Cat appearing                              |  Percentage  |    0%   |
@@ -2726,10 +2726,10 @@ __Win Condition__: Survive Until The End To Win<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Survive to the end to win. Use your Pet button to protect yourself from attacks for short period of time. Cannot win with Executioner or Jester.
 
-### Game Options
+Game Options
 |      Name      |                   Description                    |     Type     |  Default  | 
 | -------------- | ------------------------------------------------ | :----------: | :-------: |
 | Survivor       | The probability of the Survivor appearing        |  Percentage  |    0%     |
@@ -2752,10 +2752,10 @@ __Win Condition__: Finish All Tasks, Then Die<br>
 `Originally Developed by 空き瓶/EmptyBottle`<br>
 `Idea by Foolers Mod`<br>
 
-#### Role Description
+Role Description
 Finish all tasks and get killed to win. The Terrorist can also be voted out to win depending on host's settings.<br>
 
-### Game Options
+Game Options
 |            Name              |                      Description                       |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------ | :----------: | :-------: |
 | Terrorist                    | The probability of the Terrorist appearing             |  Percentage  |    0%     |
@@ -2781,10 +2781,10 @@ __Win Condition__: Eat Bodies To Win<br>
 `Originally Developed by Discussions`<br>
 `Idea by Goose Goose Duck`<br>
 
-#### Role Description
+Role Description
 Use the Report button to eat dead bodies and make them unreportable. The vulture can switch between eating bodies and reporting them using the Pet button. The Vulture wins when they've eaten a set amount of bodies, and they may also have an arrow pointing to dead bodies if enabled by host.<br>
 
-### Game Options
+Game Options
 |               Name              |                          Description                       |     Type     |  Default  | 
 | ------------------------------- | ---------------------------------------------------------- | :----------: | :-------: |
 | Vulture                         | The probability of the Vulture appearing                   |  Percentage  |    0%     |
@@ -2806,10 +2806,10 @@ __Indicator__: Cyan ★
 `Originally Developed by Discussions`<br>
 `Idea by The Other Roles`<br>
 
-#### Role Description
+Role Description
 When Bait is killed, the impostor will automatically self report.<br>
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Bair                         | The probability of the Bait modifier appearing                            |  Percentage  |    0%     |
@@ -2825,10 +2825,10 @@ __Indicator__: Brown ⁂
 `Originally Developed by Discussions`<br>
 `Idea by Mek`<br>
 
-#### Role Description
+Role Description
 When someone with Bewilder is killed, they force the killer to have crew vision distance for the rest of the game.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Bewilder                     | The probability of the Bewilder modifier appearing                        |  Percentage  |    0%     |
@@ -2841,10 +2841,10 @@ When someone with Bewilder is killed, they force the killer to have crew vision 
 
 __Indicator__: Gradient Role Name
 
-#### Role Description
+Role Description
 The Bloodlust modifier allows the user to keep the ability of their role, while also giving them the ability to kill. Kill all other players to win.
 
-### Game Options
+Game Options
 |             Name               |                                  Description                              |     Type     |  Default  | 
 | ------------------------------ | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Bloodlust                      | The probability of the Bloodlust modifier appearing                       |  Percentage  |    0%     |
@@ -2858,10 +2858,10 @@ The Bloodlust modifier allows the user to keep the ability of their role, while 
 
 __Indicator__: Green 乂<br>
 
-#### Role Description
+Role Description
 Players with the deadly modifier have their kill cooldown reduced by a set percentage.<br>
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Deadly                       | The probability of the Deadly modifier appearing                          |  Percentage  |    0%     |
@@ -2878,10 +2878,10 @@ __Indicator__: Green §<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Multiplies the killer's kill cooldown upon death.<br>
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Diseased                     | The probability of the Diseased modifier appearing                        |  Percentage  |    0%     |
@@ -2898,7 +2898,7 @@ __Indicator__: Yellow ◎ <br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 The Flash makes the player move faster. Due to technical limitations, flash moves at normal speed for other players, and flash sees other players moving at the speed of Flash.<br>
 
 ### Escalation
@@ -2908,10 +2908,10 @@ __Indicator__: Gold ◉ <br>
 `Originally Developed by Discussions`<br>
 `Idea by Det`<br>
 
-#### Role Description
+Role Description
 Players with the Escalation modifier gain a static speed boost per kill.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Flash                        | The probability of the Flash modifier appearing                           |  Percentage  |    0%     |
@@ -2926,10 +2926,10 @@ Players with the Escalation modifier gain a static speed boost per kill.
 
 __Indicator__: Yellow ☁<br>
 
-#### Role Description
+Role Description
 Grants any role the ability to vent, if they weren't able to previously vent.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Nimble                       | The probability of the Nimble modifier appearing                          |  Percentage  |    0%     |
@@ -2946,10 +2946,10 @@ __Indicator__: Maroon ?!<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Oblivious cannot report bodies.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Oblivious                    | The probability of the Oblivious modifier appearing                       |  Percentage  |    0%     |
@@ -2962,7 +2962,7 @@ Oblivious cannot report bodies.
 
 __Indicator__: Pink ♥<br>
 
-#### Role Description
+Role Description
 During the first meeting of the game, the Romantic MUST vote a player to become their partner (otherwise they'll die). Once a partner has been chosen, the Romantic can use their Pet Button to temporarily grant a shield to their partner. The Romantic wins if their partner wins (and is alive) at the end of the game. If their partner dies, the Romantic will transform into either the Vengeful Romantic or the Ruthless Romantic.
 
 #### Vengeful Romantic Role Description
@@ -2971,7 +2971,7 @@ The Vengeful Romantic had their love stripped away from them. Their goal is to n
 #### Ruthless Romantic Role Description
 The Ruthless Romantic doesn't care about anything anymore, and just wants everyone dead. They act as a normal neutral killer, winning by themselves. If player of this role was originally a crewmate, the pet button functions as their kill button with a `CD: Xs` indicator for kill cooldown.
 
-### Game Options
+Game Options
 |            Name              |                                          Description                                        |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------------------------- | :----------: | :-------: |
 | Romantic                     | The probability of the Romantic modifier appearing                                          |  Percentage  |    0%     |
@@ -2995,10 +2995,10 @@ __Indicator__: Blue ○ <br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Use the report button to report a body. In meeting chat, the Sleuth will receive a message revealing the role of the dead player. Sleuth can only see the role of the dead player if they reported the body themselves.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Sleuth                       | The probability of the Sleuth modifier appearing                          |  Percentage  |    0%     |
@@ -3014,10 +3014,10 @@ __Indicator__: Purple ※<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 If there is a tie between two players in a meeting, the Tiebreaker's vote will decide who to eject or to skip.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Tiebreaker                   | The probability of the Tiebreaker  modifier appearing                     |  Percentage  |    0%     |
@@ -3032,10 +3032,10 @@ __Indicator__: Peach ☀<br>
 `Originally Developed by Discussions`<br>
 `Idea by Town of Us Reactivated`<br>
 
-#### Role Description
+Role Description
 Torch is unaffected by lights out.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Torch                        | The probability of the Torch  modifier appearing                          |  Percentage  |    0%     |
@@ -3048,10 +3048,10 @@ Torch is unaffected by lights out.
 
 __Indicator__: Dark Maroon ◇ <br>
 
-#### Role Description
+Role Description
 Players with Unstoppable are able to kill through most types of protection, including Medic shields. Based on the host's options this may even include "pure" immunity such as the Phantom.
 
-### Game Options
+Game Options
 |            Name               |                                  Description                              |     Type     |  Default  | 
 | ----------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Unstoppable                   | The probability of the Unstoppable  modifier appearing                    |  Percentage  |    0%     |
@@ -3067,10 +3067,10 @@ __Indicator__: Gray ▲<br>
 `Originally Developed by Discussions`<br>
 `Idea by The Other Roles: GM Edition`<br>
 
-#### Role Description
+Role Description
 Can see everyone's votes in meetings.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Watcher                      | The probability of the Watcher modifier appearing                         |  Percentage  |    0%     |
@@ -3082,10 +3082,10 @@ Can see everyone's votes in meetings.
 
 __Indicator__: Green Θ <br>
 
-#### Role Description
+Role Description
 Gives even more tasks to a player.
 
-### Game Options
+Game Options
 |            Name              |                                  Description                              |     Type     |  Default  | 
 | ---------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Workhorse                    | The probability of the Workhorse  modifier appearing                      |  Percentage  |    0%     |
