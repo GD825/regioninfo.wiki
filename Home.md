@@ -37,9 +37,9 @@ Click on Role Type on The Right Side to Find Role Info
 <details>
   <summary>Crewmates</summary>
 
-    * [Alchemist](https://github.com/GD825/regioninfo/wiki/Crewmates#alchemist)
-  * [Bastion](https://github.com/GD825/regioninfo/wiki/Crewmates#bastion)
-  * [Body Guard](https://github.com/GD825/regioninfo/wiki/Crewmates#bodyguard)
+* [Alchemist](https://github.com/GD825/regioninfo/wiki/Crewmates#alchemist)
+* [Bastion](https://github.com/GD825/regioninfo/wiki/Crewmates#bastion)
+* [Body Guard](https://github.com/GD825/regioninfo/wiki/Crewmates#bodyguard)
 * [Chameleon](https://github.com/GD825/regioninfo/wiki/Crewmates#chameleon)
 * [Charmer](https://github.com/GD825/regioninfo/wiki/Crewmates#charmer)
 * [Crusader](https://github.com/GD825/regioninfo/wiki/Crewmates#crusader)
