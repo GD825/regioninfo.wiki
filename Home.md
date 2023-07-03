@@ -105,7 +105,7 @@ Click on Role Type on The Right Side to Find Role Info
   * [Opportunist](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#opportunist)
   * [Phantom](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#phantom)
   * [Postman](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#postman)
-  * [Schr%C3%B6dingers Cat](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#schr%C3%B6dingers-cat)
+  * [Schrodingers Cat](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#schr%C3%B6dingers-cat)
   * [Survivor](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#survivor)
   * [Terrorist](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#terrorist)
   * [Vulture](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#vulture)
