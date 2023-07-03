@@ -1,4 +1,4 @@
-Click on Role Type on The Right Side to Find Role Info
+Click on Role Type Below to Find Roles and Role Info
 
 <details>
   <summary>Impostors</summary>
