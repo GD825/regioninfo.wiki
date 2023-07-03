@@ -12,6 +12,17 @@ Click on Role Type on The Right Side to Find Role Info
 * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
 * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
 * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+* [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
 </details>
 
 <details>
