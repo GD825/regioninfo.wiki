@@ -68,7 +68,7 @@ __Ability__: Guess Roles To Kill<br>
 #### Role Description 
 Assassin is an evil guesser and part of the Impostor team. While in meeting the Assassin first vote locks in the player they're going to guess. Then the Assassin uses a chat command to guess the role (i.e. /r [role]). The Assassin's second guess locks in the guess. The Assassin has the ability to kill regularly and will suicide if they miss-guess.<br>
 
-### Game Options (incomplete)
+Game Options (incomplete)
 |                  Name                  |                           Description                       |     Type     |  Default  | 
 | -------------------------------------- | ----------------------------------------------------------- | :----------: | :-------: |
 | Assassin                               | The probability of the Assassin appearing                   |  Percentage  |    0%     |
@@ -92,7 +92,7 @@ __Indicator/Symbols__: "BLACKMAILED" Text Over Targeted Player<br>
 
 Shapeshift into a player to blackmail them. During meeting, the blackmailed player will have text displaying "BLACKMAILED" to all players. If the player writes a certain number of messages (determined by host) while blackmailed, they will be executed.
 
-### Game Options
+Game Options
 |               Name                    |                                  Description                              |     Type     |  Default  | 
 | ------------------------------------- | ------------------------------------------------------------------------- | :----------: | :-------: |
 | Blackmailer                           | The probability of the Blackmailer appearing                              |  Percentage  |    0%     |
@@ -117,7 +117,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Target<br>
 #### Role Description 
 Collect Bounty from Target players (marked by black name). If the Bounty Hunter kills their target, their kill cooldown is significantly reduced for their next kill. The time it takes for the target to change, the kill cooldown after killing their target, and kill cooldown after killing a non-target are predetermined by host in settings.<br>
 
-### Game Options
+Game Options
 |               Name                    |                                  Description                               |     Type     |  Default  | 
 | ------------------------------------- | -------------------------------------------------------------------------- | :----------: | :-------: |
 | BountyHunter                          | The probability of the Bounty Hunter appearing                             |  Percentage  |    0%     |
@@ -143,7 +143,7 @@ __Indicatior/Symbols__: None<br>
 #### Role Description 
 Shapeshift into a player and cause every living player to shapeshift into the chosen player for a short amount of time. When the duration is over, or if a meeting is called, players return to their normal form.<br>
 
-### Game Options
+Game Options
 |       Name           |                  Description                        |     Type     |  Default  | 
 | -------------------- | --------------------------------------------------- | :----------: | :-------: |
 | Camouflager          | The probability of the Camouflager appearing        |  Percentage  |    0%     |
@@ -169,7 +169,7 @@ __Indicatior/Symbols__: Text Indicator Displaying Current Mode<br>
 #### Role Description
 Use the Pet button to alternate between Role-Blocking and Killing. Role-Blocks prevent killing, reporting dead bodies, calling meetings, shapeshifting, and venting.<br>
 
-### Game Options
+Game Options
 |        Name             |                      Description                  |     Type     |    Default    | 
 | ----------------------- | ------------------------------------------------- | :----------: | :-----------: | 
 | Consort                 | The probability of the Consort appearing          |  Percentage  |      0%       |
@@ -194,7 +194,7 @@ __Indicatior/Symbols__: None<br>
 #### Role Description
 The Creeper's only job is to cause as much devasation as possible. Use either your Pet or Shapeshift button to kill yourself and any player within a radius. You might find yourself lucky and be protected from your bombs with a shield (ex. medic shield) and live to see another day. If the option is off however, not even the medic shield will protect you.<br>
 
-### Game Options
+Game Options
 |        Name        |                               Description                               |     Type     |    Default    | 
 | ------------------ | ----------------------------------------------------------------------- | :----------: | :-----------: |
 | Creeper            | The probability of the Creeper appearing                                |  Percentage  |      0%       |
