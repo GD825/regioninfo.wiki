@@ -96,25 +96,51 @@ Click on Role Type on The Right Side to Find Role Info
 <details>
   <summary>Neutral Passive</summary>
 
-  * [Assassin](https://github.com/GD825/regioninfo/wiki/Impostors#assassin)
-  * [Blackmailer](https://github.com/GD825/regioninfo/wiki/Impostors#blackmailer)
-  * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+  * [Amnesiac](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#amnesiac)
+  * [Amalgation](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#amalgamation)
+  * [Copycat](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#copycat)
+  * [Executioner](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#executioner)
+  * [Hacker](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#hacker)
+  * [Jester](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#jester)
+  * [Opportunist](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#opportunist)
+  * [Phantom](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#phantom)
+  * [Postman](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#postman)
+  * [Schr%C3%B6dingers Cat](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#schr%C3%B6dingers-cat)
+  * [Survivor](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#survivor)
+  * [Terrorist](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#terrorist)
+  * [Vulture](https://github.com/GD825/regioninfo/wiki/Neutral-Passive#vulture)
 </details>
 
 <details>
   <summary>Madmates</summary>
 
-  * [Assassin](https://github.com/GD825/regioninfo/wiki/Impostors#assassin)
-  * [Blackmailer](https://github.com/GD825/regioninfo/wiki/Impostors#blackmailer)
-  * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+  * [Madmate](https://github.com/GD825/regioninfo/wiki/MadMates#madmate)
+  * [Mad Guardian](https://github.com/GD825/regioninfo/wiki/MadMates#mad-guardian)
+  * [Mad Snitch](https://github.com/GD825/regioninfo/wiki/MadMates#mad-snitch)
+ * [Parasite](https://github.com/GD825/regioninfo/wiki/MadMates#parasite)
 </details>
 
 <details>
   <summary>Modifiers</summary>
 
-  * [Assassin](https://github.com/GD825/regioninfo/wiki/Impostors#assassin)
-  * [Blackmailer](https://github.com/GD825/regioninfo/wiki/Impostors#blackmailer)
-  * [Bounty Hunter](https://github.com/GD825/regioninfo/wiki/Impostors#bounty-hunter)
+  * [Bait](https://github.com/GD825/regioninfo/wiki/Modifiers#bait)
+  * [Bewilder](https://github.com/GD825/regioninfo/wiki/Modifiers#bewilder)
+  * [Bloodlust](https://github.com/GD825/regioninfo/wiki/Modifiers#bloodlust)
+ * [Deadly](https://github.com/GD825/regioninfo/wiki/Modifiers#deadly)
+ * [Diseased](https://github.com/GD825/regioninfo/wiki/Modifiers#diseased)
+ * [Escalation](https://github.com/GD825/regioninfo/wiki/Modifiers#escalation)
+ * [Flash](https://github.com/GD825/regioninfo/wiki/Modifiers#flash)
+ * [Nimble](https://github.com/GD825/regioninfo/wiki/Modifiers#nimble)
+ * [Oblivious](https://github.com/GD825/regioninfo/wiki/Modifiers#oblivious)
+* [Romantic](https://github.com/GD825/regioninfo/wiki/Modifiers#romantic)
+* [Ruthless Romantic](https://github.com/GD825/regioninfo/wiki/Modifiers#romantic)
+* [Sleuth](https://github.com/GD825/regioninfo/wiki/Modifiers#sleuth)
+* [Tiebreaker](https://github.com/GD825/regioninfo/wiki/Modifiers#tiebreaker)
+* [Torch](https://github.com/GD825/regioninfo/wiki/Modifiers#torch)
+* [Unstoppable](https://github.com/GD825/regioninfo/wiki/Modifiers#unstoppable)
+* [Vengeful Romantic](https://github.com/GD825/regioninfo/wiki/Modifiers#romantic)
+* [Watcher](https://github.com/GD825/regioninfo/wiki/Modifiers#watcher)
+* [Workhorse](https://github.com/GD825/regioninfo/wiki/Modifiers#workhorse)
 </details>
 
 
