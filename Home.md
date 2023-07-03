@@ -2894,17 +2894,7 @@ Game Options
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Flash
-
-__Indicator__: Yellow ◎ <br>
-
-`Originally Developed by Discussions`<br>
-`Idea by Town of Us Reactivated`<br>
-
-Role Description
-The Flash makes the player move faster. Due to technical limitations, flash moves at normal speed for other players, and flash sees other players moving at the speed of Flash.<br>
-
-### Escalation
+## Escalation
 
 __Indicator__: Gold ◉ <br>
 
@@ -2922,6 +2912,17 @@ Game Options
 | Speed Increase               | The increase in speed granted to the Flash                                |    Number    |   0.25    |
 | Escalation                   | The probability of the Escalation modifier appearing                      |  Percentage  |    0%     |
 | ┗ Additional Speed Per Kill  | The increase in speed granted per kill                                    |    Number    |   0.4     |
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Flash
+
+__Indicator__: Yellow ◎ <br>
+
+`Originally Developed by Discussions`<br>
+`Idea by Town of Us Reactivated`<br>
+
+Role Description
+The Flash makes the player move faster. Due to technical limitations, flash moves at normal speed for other players, and flash sees other players moving at the speed of Flash.<br>
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
